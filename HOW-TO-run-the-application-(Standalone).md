@@ -25,7 +25,7 @@ C:\path\to\mongodb\bin\mongo.exe
 In a terminal, run the following commands:
 ```bash
 # Change to the REST api folder
-cd ./manord2d-api
+cd ./manor-d2d-api
 # Start the application
 node index.js
 ```
@@ -33,7 +33,7 @@ node index.js
 In a terminal, run the following commands:
 ```bash
 # Change to the webapp folder
-cd ./manord2d-ui
+cd ./manor-d2d-ui
 # Start the application
 npm start
 ```
